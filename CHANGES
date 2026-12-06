@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Added SourceDatasets[0].Version="3", corrected overlap ID 010705041 in README, and documented derivatives/neuralreport/.
+
 1.0.0 2026-12-06
   - Initial clean BIDS release of Dryad 10.5061/dryad.n2z34tn3d (34 young adult 2-back MoBI EEGLAB recordings, 32.5136 h, CC0-1.0).
