@@ -2,10 +2,20 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Increased cognitive load",
-  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recorded at 2048 Hz from 34 young adults performing a 2-back visual Go/NoGo response inhibition task under increased cognitive load. Participants performed the task while sitting and while walking on a treadmill, enabling study of dual-task effects on neural resource allocation. The dataset is a BIDS curation of a Dryad deposit and contains continuous EEGLAB recordings totaling about 32.5 hours.",
-  "methods_description": "64-channel BioSemi ActiveTwo EEG (A1-A32/B1-B32, 2048 Hz, CMS/DRL reference) was recorded while participants performed a 2-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with local paths and host identifiers scrubbed from headers.",
+  "description": "Raw 64-channel BioSemi EEG recorded with a Mobile Brain-Body Imaging (MoBI) setup from 34 young adults performing a 2-back visual Go/NoGo response inhibition task under increased cognitive load. Participants performed the task while sitting and while walking on a treadmill, enabling study of how neural resources are reallocated during dual-tasking. The dataset is curated in BIDS format from a Dryad deposit.",
+  "methods_description": "EEG was recorded at 2048 Hz with a 64-channel BioSemi ActiveTwo system (CMS/DRL reference) while participants performed a 2-back visual Go/NoGo response inhibition task, seated and walking on a treadmill. Recordings are stored as continuous EEGLAB .set/.fdt files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
+  "authors": {
+    "Eleni Patelaki": {
+      "orcid": "0000-0001-7036-3876"
+    },
+    "John J. Foxe": {
+      "orcid": "0000-0002-4300-3098"
+    },
+    "Amber L. McFerren": {},
+    "Edward G. Freedman": {}
+  },
   "keywords": [
     {
       "term": "EEG"
@@ -20,15 +30,15 @@
       "term": "Go/NoGo task"
     },
     {
-      "term": "dual-task walking"
-    },
-    {
-      "term": "cognitive load"
+      "term": "dual-tasking"
     },
     {
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "cognitive load"
     }
   ],
   "related_identifiers": [
@@ -83,17 +93,8 @@
     ".json",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "authors": {
-    "Eleni Patelaki": {
-      "orcid": "0000-0001-7036-3876"
-    },
-    "John J. Foxe": {
-      "orcid": "0000-0002-4300-3098"
-    },
-    "Amber L. McFerren": {},
-    "Edward G. Freedman": {}
-  },
-  "source_hash": "72fa5db90d7c65f7a957683a17663ec1b2a8b94eba7986a4a9cfab2976f9251e"
+  "source_hash": "6a7d287b1238fb949bd6ecd93130ec8365d065d7248893949be699782c17a8f7"
 }
