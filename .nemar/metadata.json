@@ -1,0 +1,100 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Eleni Patelaki": {
+      "orcid": "0000-0001-7036-3876"
+    },
+    "John J. Foxe": {
+      "orcid": "0000-0002-4300-3098"
+    },
+    "Emma P. Mantel": {},
+    "George Kassis": {},
+    "Edward G. Freedman": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.n2z34tn3d",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroscience.2023.09.012",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5061/dryad.mgqnk9947",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.5061/dryad.xsj3tx9nb",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001292",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001292",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NICHD",
+      "award_number": "3P50HD103536-05S1"
+    }
+  ],
+  "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Increased cognitive load",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "59.10 GB (70 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".html",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Raw 64-channel BioSemi ActiveTwo EEG recordings (2048 Hz) from 34 young adults performing a 2-back visual Go/NoGo response inhibition task under increased cognitive load. Participants performed the task while sitting and while walking on a treadmill, in a Mobile Brain-Body Imaging (MoBI) dual-tasking paradigm. The dataset is a BIDS-curated version of a Dryad deposit and accompanies a study on neural resource reallocation during walking under cognitive load.",
+  "methods_description": "64-channel BioSemi ActiveTwo EEG (A1-A32/B1-B32, CMS/DRL reference) sampled at 2048 Hz while participants performed a 2-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with local paths and host/network identifiers scrubbed from headers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Mobile Brain-Body Imaging"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "Go/NoGo"
+    },
+    {
+      "term": "dual-tasking"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "cognitive load"
+    }
+  ],
+  "source_hash": "c5efe3da02c15096695a3f78724b5f36dd8288d85e6aa19e23a6227cc2c43eb4"
+}
