@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Increased cognitive load",
-  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recordings from 34 young adults performing a 2-back visual Go/NoGo response inhibition task under increased cognitive load. Participants performed the task while sitting and while walking on a treadmill, enabling study of how neural resources are reallocated during dual-tasking. The dataset is curated in BIDS format from a Dryad deposit.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz with CMS/DRL common-mode reference. Participants performed a 2-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. Recordings are stored as continuous EEGLAB .set/.fdt files.",
+  "description": "Raw 64-channel BioSemi EEG recorded with a Mobile Brain-Body Imaging (MoBI) setup from 34 young adults performing a 2-back visual Go/NoGo response inhibition task. The task was performed under increased cognitive load, both while sitting and while walking on a treadmill. The dataset supports investigation of how neural resources are reallocated during dual-tasking.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 2-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with local paths and host identifiers scrubbed from the headers.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +15,8 @@
     },
     "Emma P. Mantel": {},
     "George Kassis": {},
-    "Edward G. Freedman": {}
+    "Edward G. Freedman": {},
+    "Amber L. McFerren": {}
   },
   "keywords": [
     {
@@ -28,18 +29,18 @@
       "term": "response inhibition"
     },
     {
-      "term": "Go/NoGo"
+      "term": "Go/NoGo task"
     },
     {
       "term": "dual-tasking"
     },
     {
+      "term": "cognitive load"
+    },
+    {
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
-    },
-    {
-      "term": "cognitive load"
     }
   ],
   "related_identifiers": [
@@ -96,5 +97,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "ddfe154a8594f166b41348968dc09a77160764c387e2c9f183b2226a7d250c22"
+  "source_hash": "97bcf9cb85c89696545f3cdb09a949dd6bff9bbc17cb736ba5994bc0c23de971"
 }
