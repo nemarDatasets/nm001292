@@ -1,3 +1,6 @@
+1.0.3 2026-12-06
+  - Restored exact verbatim sentence order of EthicsApprovals in dataset_description.json and README.
+
 1.0.2 2026-12-06
   - Set Authors to Eleni Patelaki, John J. Foxe, Amber L. McFerren, and Edward G. Freedman.
   - Restored verbatim sentence order of EthicsApprovals in dataset_description.json and README.

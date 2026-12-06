@@ -6,18 +6,12 @@
   "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 2-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with local paths and host identifiers scrubbed from the headers.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
-  "authors": {
-    "Eleni Patelaki": {
-      "orcid": "0000-0001-7036-3876"
-    },
-    "John J. Foxe": {
-      "orcid": "0000-0002-4300-3098"
-    },
-    "Emma P. Mantel": {},
-    "George Kassis": {},
-    "Edward G. Freedman": {},
-    "Amber L. McFerren": {}
-  },
+  "authors": [
+    "Eleni Patelaki",
+    "John J. Foxe",
+    "Amber L. McFerren",
+    "Edward G. Freedman"
+  ],
   "keywords": [
     {
       "term": "EEG"
