@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Unique 9-digit study participant identifier prefixed with sub- (from 2-back YAs sheet of upstream metadata.xlsx). Seven subjects (010705001, 010705002, 010705004, 010705005, 010705020, 010705037, 010705039) also completed the separate 1-back session deposited at doi:10.5061/dryad.mgqnk9947."
+    "Description": "Unique 9-digit study participant identifier prefixed with sub- (from 2-back YAs sheet of upstream metadata.xlsx). Seven subjects (010705001, 010705002, 010705004, 010705005, 010705020, 010705041, 010705039) also completed the separate 1-back session deposited at doi:10.5061/dryad.mgqnk9947."
   },
   "age": {
     "Description": "Participant age at the time of recording.",

@@ -1,3 +1,8 @@
+1.0.2 2026-12-06
+  - Set Authors to Eleni Patelaki, John J. Foxe, Amber L. McFerren, and Edward G. Freedman.
+  - Restored verbatim sentence order of EthicsApprovals in dataset_description.json and README.
+  - Fixed overlap ID 010705041 in participants.json and documented Dryad v3 in sourcedata/README.
+
 1.0.1 2026-12-06
   - Added SourceDatasets[0].Version="3", corrected overlap ID 010705041 in README, and documented derivatives/neuralreport/.
 
